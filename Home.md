@@ -2,7 +2,7 @@ Welcome to the cli wiki!
 
 In this page there are some random notes about the library.
 The target are mainly the contributors.
-Eventually, some of these thoughts will end up into the `CONTRIBUTE.md` file.
+Eventually, some of these thoughts will end up into the `CONTRIBUTING.md` file.
 
 # Goals (and non goals)
 * I started this library out of a specific need of mine, after searching in vain for
