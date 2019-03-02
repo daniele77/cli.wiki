@@ -5,6 +5,14 @@ The target are mainly the contributors.
 Eventually, some of these thoughts will end up into the `CONTRIBUTING.md` file.
 
 # Goals (and non goals)
+* The library goal is to provide an interactive command line to C++ programs
+  (in particular to asynchronous programs).
+  The behaviour of the CLI provided should be as similar as possible to bash as for as
+  history and autocompletion.
+  One of the more useful feature for servers and embedded software is the telnet server,
+  i.e., its capability to provide a cli through a tcp port, so that a remote user
+  can open a telnet client (or netcat) and interact with the cli.
+  Moreover, we try to keep the menu structure as flexible as possible.
 * I started this library out of a specific need of mine, after searching in vain for
   something similar. After developing it, I though it would be nice to share it
   with other developers that might need it.
