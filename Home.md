@@ -2,7 +2,7 @@ Welcome to the cli wiki!
 
 In this page there are some random notes about the library.
 The target are mainly the contributors.
-Eventually, some of these thoughts will end up into the `CONTRIBUTING.md` file.
+Eventually, some of these thoughts will end up into the `CONTRIBUTING.md`, `README.md` and other repo files.
 
 # Goals (and non goals)
 * The library goal is to provide an interactive command line to C++ programs
@@ -25,6 +25,12 @@ Eventually, some of these thoughts will end up into the `CONTRIBUTING.md` file.
   The same applies if you rewrite any C++17 features and include it in the library:
   unless this is the only way to implement a very useful feature of cli library, I won’t accept the pull request.
 * TODO ...
+
+# Roadmap
+TODO
+
+#FAQ
+TODO
 
 # Other
 * I’d like to publish a list of projects using the library, maybe on a page of this wiki
