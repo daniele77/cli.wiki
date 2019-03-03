@@ -44,27 +44,31 @@ Then, the term “cli” is ambiguous because it can refer to the general concep
 to the general concept of command line parameter parsing, or several libraries.
 
 So, I plan to change the name of the library in the future. For this I want to ask you:
+
 * What are the issues I will be facing by changing the name of an existing github project?
   (e.g., link name, repository name, ...)
 * Any suggestion for a good name? A good name for me is ideally one autoexplicative and not already used
   by other well-known projects. If I don’t find an autoexplicative name, I will opt for some
   name with no meaning at all.
+
 To answer to any of these questions, you can use the github issue tracker or — better — my twitter account 
 @DPallastrelli. Eventually I will do a twitter poll to decide for a good name.
 
 ## Isn’t the snake_case naming convention better than the CamelCase for C++ code?
 
-I don’t think it’s better (with CamelCase you have way more combination of identifiers available)
-but surely is the de-facto standard in modern C++ code.
-Unfortunately, the cli library started inside projects with that convention,
+I don’t think it’s better (with CamelCase you have way more combinations of identifiers available)
+but surely it is the de-facto standard in modern C++ code.
+Unfortunately, the _cli_ library started inside projects with that convention,
 and the first public releases had CamelCase APIs.
 Since I don’t want to break code already using the library
 just for a matter of “conventions”, I won’t change my code to snake_case.
 
-**But**. If
-1. The project will reach 1000 stars AND
-2. Someone open an item in the github issue tracker asking me to change to snake_case AND
+**However**. If
+
+1. The project will reach 1000 stars **AND**
+2. Someone open an item in the github issue tracker asking me to change to snake_case **AND**
 3. The item reach at least 800 stars
+
 then, I will change the case of the whole source code, breaking the API.
 
 
