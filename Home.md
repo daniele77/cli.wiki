@@ -29,7 +29,11 @@ Eventually, some of these thoughts will end up into the `CONTRIBUTING.md`, `READ
 
 # Roadmap
 
-TODO
+* Dynamically attach/detach/enable/disable of commands and submenus
+* Better description for parameters in help (explicit description VS type based)
+* Using variadic template when adding a new command
+* cmake support
+* Adding .clang-format ?
 
 
 # FAQ
