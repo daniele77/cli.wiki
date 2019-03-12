@@ -29,12 +29,13 @@ Eventually, some of these thoughts will end up into the `CONTRIBUTING.md`, `READ
 
 # Roadmap
 
-* Dynamically attach/detach/enable/disable of commands and submenus
+* Dynamically attach/detach/enable/disable of commands and submenus (issue #15)
 * Better description for parameters in help (explicit description VS type based)
 * Using variadic template when adding a new command
 * cmake support
 * Adding .clang-format ?
-
+* Optionally delimitate string parameters by " (issue #38)
+* Add vcpkg support (issue #23)
 
 # FAQ
 
