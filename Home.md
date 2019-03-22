@@ -37,6 +37,7 @@ Eventually, some of these thoughts will end up into the `CONTRIBUTING.md`, `READ
 * Optionally delimitate string parameters by " (issue #38)
 * Add vcpkg support (issue #23)
 * Add automated test
+* Add persistence of history
 
 # FAQ
 
