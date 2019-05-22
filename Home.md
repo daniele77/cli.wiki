@@ -29,37 +29,37 @@ Eventually, some of these thoughts will end up into the `CONTRIBUTING.md`, `READ
 
 # Roadmap
 
-* Dynamically attach/detach/enable/disable of commands and submenus (issue #15)
-* Better description for parameters in help (explicit description VS type based)
-* Using variadic template when adding a new command
-* cmake support
+* ~~Dynamically attach/detach/enable/disable of commands and submenus (issue #15)~~
+* ~~Better description for parameters in help (explicit description VS type based)~~
+* ~~Using variadic template when adding a new command~~
+* ~~cmake support~~
 * Adding .clang-format ?
-* Optionally delimitate string parameters by " (issue #38)
-* Add vcpkg support (issue #23)
-* Add automated test
+* ~~Optionally delimitate string parameters by " (issue #38)~~
+* ~~Add vcpkg support (issue #23)~~
+* ~~Add automated test~~
 * Add persistence of history
 
 # FAQ
 
 ## Isn’t the name “cli” a little bit too generic?
 
-Yes, it is. The library was developed initially to satisfy my needs, to be included just in my projects.
-For that purpose, “cli” was perfectly fine.
-Now that the library starts to get used by other people, the original name starts to show its limits.
+Yes, it is. The library was initially developed to satisfy my needs, to be included just in my projects.
+For that purpose, “cli” was fine.
+Unfortunately, now that the library starts to get used by other people, the original name starts to show all its limits.
 First of all, it’s difficult to find it on google.
-Then, the term “cli” is ambiguous because it can refer to the general concept of interactive command line,
+Then, the term “cli” is ambiguous because it can refer to the general concept of an interactive command line,
 to the general concept of command line parameter parsing, or several libraries.
 
 So, I plan to change the name of the library in the future. For this I want to ask you:
 
-* What are the issues I will be facing by changing the name of an existing github project?
+* Which issues will I be facing by changing the name of an existing github project?
   (e.g., link name, repository name, ...)
-* Any suggestion for a good name? A good name for me is ideally one autoexplicative and not already used
-  by other well-known projects. If I don’t find an autoexplicative name, I will opt for some
+* Any suggestion for a good name? A good name for me is ideally one self-explanatory and not already used
+  by other well-known projects. If I don’t find a self-explanatory name, I will opt for some
   name with no meaning at all.
 
-To answer to any of these questions, you can use the github issue tracker or — better — my twitter account 
-@DPallastrelli. Eventually I will do a twitter poll to decide for a good name.
+To answer any of these questions, you can use the github issue tracker or — better — my twitter account 
+@DPallastrelli. Eventually, I will do a twitter poll to decide on a good name.
 
 ## Isn’t the snake_case naming convention better than the CamelCase for C++ code?
 
