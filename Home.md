@@ -19,7 +19,7 @@ Eventually, some of these thoughts will end up into the `CONTRIBUTING.md`, `READ
   I wrote this library out of a specific need, and not to show off
   my C++/design/other skills.
   Please, remember this before writing a comment, open an issue or doing a pull request.
-* The library must remain compilable with every c++14 compliant compiler.
+* Every c++14 compliant compiler should be able to compile the library.
   This is because many projects already using the library are constrained to old compilers.
   For this reason, I can’t accept pull requests exploiting C++ features newer than C++14 standard.
   The same applies if you rewrite any C++17 features and include it in the library:
