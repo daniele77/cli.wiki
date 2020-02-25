@@ -78,6 +78,22 @@ just for a matter of “conventions”, I won’t change my code to snake_case.
 
 then, I will change the case of the whole source code, breaking the API.
 
+## Why don't you use clang-format to format cli source files?
+
+I admit I have worked on a .clang-format file for quite a while,
+in the hope to find the best options to get a result similar to what I'm used to.
+Unfortunately, I find clang-format quite limited and I gave up.
+
+After a while, I realized that after all, it's not a great idea to 
+let a tool format your code for you.
+Yes, on huge codebases, with lots of developers working on it,
+it might be useful using a tool to keep the formatting consistent.
+On the other hand, on small projects, with one (or few) developers,
+the formatting should be done at hand
+because some kind of formatting conveys information,
+and definitely you don't want a tool to remove that information.
+
+
 
 
 # Other
