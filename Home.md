@@ -33,11 +33,15 @@ Eventually, some of these thoughts will end up into the `CONTRIBUTING.md`, `READ
 * ~~Better description for parameters in help (explicit description VS type based)~~
 * ~~Using variadic template when adding a new command~~
 * ~~cmake support~~
-* Adding .clang-format ?
+* ~~Adding .clang-format ?~~
 * ~~Optionally delimitate string parameters by " (issue #38)~~
 * ~~Add vcpkg support (issue #23)~~
 * ~~Add automated test~~
-* Add persistence of history
+* ~~Add persistence of history~~
+* Limit boost dependency to `CliTelnetServer`
+* User defined arguments (issue #69)
+* Session context in menu items (issue #49)
+
 
 # FAQ
 
